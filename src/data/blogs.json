@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "category": "Development",
+    "author": "Abhishek",
+    "date": "2026-12-10",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee",
+    "description": "Learn the fundamentals of React development.",
+    "content": "React is a popular JavaScript library for building user interfaces. It allows developers to create reusable components and interactive applications."
+  },
+  {
+    "id": 2,
+    "title": "Understanding JavaScript",
+    "category": "Programming",
+    "author": "Rahul",
+    "date": "2026-12-11",
+    "image": "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a",
+    "description": "Explore the basics of modern JavaScript.",
+    "content": "JavaScript is a programming language used to create dynamic and interactive websites."
+  },
+  {
+    "id": 3,
+    "title": "Web Design Fundamentals",
+    "category": "Design",
+    "author": "Amit",
+    "date": "2026-12-12",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "description": "Learn how to design beautiful websites.",
+    "content": "Web design combines layout, typography, colors and usability to create a great user experience."
+  }
+]
